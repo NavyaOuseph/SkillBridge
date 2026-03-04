@@ -1,0 +1,220 @@
+:root {
+    --primary: #f69050;
+    --light: #f0e4de;
+    --dark: #181d38;
+}
+
+section {
+    padding: 80px 0;  /* adds vertical spacing between sections */
+}
+
+/*** Buttons ***/
+.btn {
+    background-color: var(--primary);
+    border: none;
+    color: #fff;
+    font-weight: 600;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: transparent;
+    color: var(--primary);
+    border: 1px solid var(--primary);
+}
+
+/*** Navbar ***/
+.navbar-light .navbar-nav .nav-link {
+    margin-right: 30px;
+    padding: 15px 0;
+    color: var(--dark);
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link.active {
+    color: var(--primary);
+}
+/* Make SkillBridge brand larger and bold */
+.navbar-brand {
+    font-size: 35px;      /* increase size */
+    font-weight: 900;     /* extra bold */
+    color: var(--primary); /* optional: accent color */
+}
+
+.navbar-brand span {
+    color: #fb873f;       /* keeps the “Bridge” in accent color */
+}
+
+/*** Hero Section ***/
+.hero-section {
+    background: url("../images/img1.jpg") center/cover no-repeat;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    flex-direction: column;
+    padding: 0 20px;
+}
+
+.hero-section h1 {
+    font-size: 60px;
+    font-weight: 900;
+    color: #ffffff;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    line-height: 1.2;
+    font-family: 'Arial Black', Arial, sans-serif;
+}
+
+.hero-section p {
+    font-size: 22px;
+    max-width: 700px;
+    line-height: 1.5;
+    text-align: center;
+    margin: 0 auto 30px;
+    color: #ffffff;
+}
+
+.hero-section .btn {
+    background-color: #fb873f;
+    color: #fff;
+    font-weight: 600;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.hero-section .btn:hover {
+    background-color: transparent;
+    color: #fb873f;
+    border: 2px solid #fb873f;
+}
+
+/*** Section Titles ***/
+.section-title {
+    position: relative;
+    display: inline-block;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--primary);
+    margin-top: 10px;
+}
+
+/*** Services Icon Images ***/
+.service-item img {
+    width: 80px;        /* adjust size as needed */
+    height: 80px;       /* keep square for icons */
+    object-fit: contain; /* fit image inside box without cropping */
+    border-radius: 0;    /* remove rounding for icons */
+    margin-bottom: 15px; /* spacing between image and text */
+    transition: transform 0.3s;
+}
+
+.service-item:hover img {
+    transform: scale(1.1); /* optional hover effect */
+}
+
+.service-item {
+    text-align: center;
+    margin-bottom: 40px;  /* space between each service item */
+    transition: all 0.3s ease-in-out;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.service-item:hover img {
+    transform: scale(1.1);
+}
+
+.service-item h5 {
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.service-item p {
+    font-size: 14px;
+    color: #555;
+}
+
+/*courses*/
+.course-item img.course-icon {
+    width: 80px;      /* small icon size */
+    height: 80px;     /* small icon size */
+    object-fit: contain; /* fit without zoom */
+    margin-bottom: 15px;
+    transition: transform 0.3s;
+}
+
+.course-item:hover img.course-icon {
+    transform: scale(1.1);
+}
+
+
+.course-item {
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+    height: 100%;
+}
+
+.course-item img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.course-item:hover {
+    transform: translateY(-5px);
+}
+
+
+.btn:hover {
+    background: transparent;
+    border: 1px solid #fb873f;
+    color: #fb873f;
+}
+
+
+
+/*** Services, Courses, Team ***/
+.course-item{
+    text-align: center;
+    margin-bottom: 30px;
+    transition: all 0.3s ease-in-out;
+}
+
+
+.service-item h5,
+.course-item h5 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+/*** Contact Form ***/
+#contact .form-control {
+    margin-bottom: 15px;
+    border-radius: 0;
+}
+
+/*** Footer ***/
+footer.footer {
+    background-color: var(--dark);
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
